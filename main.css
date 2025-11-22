@@ -1,0 +1,206 @@
+body {
+    background: linear-gradient(to bottom, #B9CEFF, #FFFFFF);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.slidermain {
+    height: 100%;
+}
+
+.slider img {
+    display: block;
+    height: 250px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.bx-wrapper {
+    border: none !important;
+    box-shadow: none !important;
+    margin-bottom: 0 !important;
+    background: transparent !important;
+}
+
+h3 {
+    text-align: center;
+    font-family: "Sniglet", system-ui;
+    font-size: 3em;
+    color: #0060A9;
+    text-shadow: 2px 2px 0px #FFF;
+}
+
+#cin1 {
+    width: 80px;
+    vertical-align: middle;
+    margin-right: 10px;
+    animation: cin 1s infinite alternate;
+}
+
+#cin2 {
+    width: 80px;
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+@keyframes cin {
+    0% {
+        transform: rotate(-20deg);
+    }
+
+    100% {
+        transform: rotate(20deg);
+    }
+}
+
+.caja {
+    border: 1px solid red;
+    color: #555;
+}
+
+.uno {
+    grid-area: uno;
+    background-color: #FFFFFF;
+    border-radius: 20px;
+    border: 3px solid #E0F7FA;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(185, 206, 255, 0.4);
+
+}
+
+.dos {
+    grid-area: dos;
+    background-color: #FFFFFF;
+    border-radius: 20px;
+    border: 3px solid #E0F7FA;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(185, 206, 255, 0.4);
+
+}
+
+.tres {
+    grid-area: tres;
+    background-color: #FFFFFF;
+    border-radius: 20px;
+    border: 3px solid #E0F7FA;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(185, 206, 255, 0.4);
+
+}
+
+.cajas {
+    display: grid;
+    grid-template-areas:
+        "uno dos tres";
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    padding: 20px;
+
+}
+
+h1 {
+    text-align: left;
+    font-family: 'Sniglet', system-ui;
+    font-size: 2em;
+    color: #5CACEE;
+    font-weight: bold;
+    margin: 10px;
+}
+
+.caja ul {
+    text-align: left;
+    margin: 10px;
+}
+
+.caja li {
+    list-style: circle;
+    font-size: 1.1em;
+    font-family: 'Comic Neue', cursive;
+    font-weight: 400;
+}
+
+.cinna {
+    display: block;
+    margin-bottom: 5px;
+    font-family: 'Sniglet', system-ui;
+    color: #0060A9;
+    font-size: 1.1em;
+
+}
+
+.cinna input[type="text"],
+.cinna input[type="email"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #B9CEFF;
+    border-radius: 15px;
+    font-family: 'Comic Neue', cursive;
+    box-sizing: border-box;
+    color: #555;
+}
+
+.cinna button {
+    width: 100%;
+    padding: 5px;
+    color: #FFFFFF;
+    border: none;
+    font-size: 0.9em;
+    border-radius: 20px;
+    transition: background-color 0.3s;
+    background-color: #5CACEE;
+    cursor: pointer;
+    box-shadow: 0 4px 0px #3a9ad9;
+}
+
+.cinna button:hover {
+    background-color: #3a9ad9;
+}
+
+.cinna img {
+    display: block;
+    margin: 10px auto;
+    width: 300px;
+    border-radius: 20px;
+
+}
+
+@media (max-width: 800px) {
+    .cajas {
+        grid-template-areas:
+            "uno"
+            "dos"
+            "tres";
+        grid-template-columns: 1fr;
+    }
+}
+
+.footer {
+   
+    text-align: center;
+    font-size: 15px;
+    background-color: #7B5E57;
+    color: #FFFDD0;
+    padding: 15px;
+
+
+}
+
+a i {
+    font-size: 20px;
+    color: #FFFDD0;
+    margin: 0 10px;
+    transition: color 0.3s;
+    text-decoration: none;
+
+}
+
+a i:hover {
+    color: #FF9EAA;
+    font-size: 26px;
+
+}
